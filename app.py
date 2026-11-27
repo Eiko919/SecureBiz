@@ -23,5 +23,5 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-html = Path(__file__).with_name("site.html").read_text(encoding="utf-8")
+html = Path(__file__).with_name("index.html").read_text(encoding="utf-8")
 components.html(html, height=900, scrolling=True)
