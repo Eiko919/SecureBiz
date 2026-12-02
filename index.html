@@ -217,6 +217,81 @@ textarea{width:100%;min-height:320px;resize:vertical;background:var(--code-bg);c
 .stack{display:flex;flex-direction:column;gap:20px}.small{font-size:14px;color:var(--muted)}.score{display:flex;flex-wrap:wrap;gap:24px;align-items:center}.score .num{font-size:60px;line-height:1}.num.High{color:var(--high)}.num.Medium{color:var(--med)}.num.Good{color:var(--ok)}
 .item{border:1px solid var(--line);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:8px}.item ul{list-style:disc;padding-left:20px}.tag{align-self:flex-start;font-size:12px;border:1px solid currentColor;border-radius:99px;padding:2px 10px}
 .sec.band{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.pill.p-low{background:var(--surface-2);color:var(--muted)}
+.as-stack{display:flex;flex-direction:column;gap:20px;min-width:0}
+.as-card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:20px;min-width:0}
+@media (max-width:600px){.as-card{padding:20px;border-radius:16px}}
+.as-card h2{font-family:var(--font-display);font-size:clamp(24px,3.6vw,32px);font-weight:700;letter-spacing:-.02em;line-height:1.12;outline:none}
+.as-card h2.as-h2{font-size:clamp(21px,3vw,26px)}
+.as-lead{color:var(--muted);font-size:17px}
+.as-facts{display:flex;flex-wrap:wrap;gap:8px 20px;color:var(--muted);font-size:14.5px}
+.as-facts li{display:flex;gap:8px;align-items:center}
+.as-facts li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.as-field{display:flex;flex-direction:column;gap:6px;font-weight:500;font-size:15px;min-width:0}
+.as-field input,.as-field select{min-height:46px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;font-weight:400;width:100%}
+.as-two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:600px){.as-two{grid-template-columns:1fr}}
+.as-label{font-weight:500;font-size:15px;margin-bottom:8px}
+.as-tools{display:flex;flex-wrap:wrap;gap:8px}
+.as-tool{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-size:15px}
+.as-tool:hover{border-color:var(--accent)}
+.as-tool[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:600}
+.as-tool[aria-pressed="true"]::before{content:"\2713\00a0"}
+.as-count{font-size:14.5px;color:var(--muted)}
+.as-nav{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.as-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--muted)}
+.as-cat{font-weight:600;color:var(--accent-ink);text-transform:uppercase;letter-spacing:.08em;font-size:12.5px}
+.as-prog{height:8px;border-radius:99px;background:var(--surface-2);overflow:hidden}
+.as-prog i{display:block;height:100%;background:var(--accent);border-radius:99px;transition:width .3s}
+.as-steps{display:flex;gap:6px;flex-wrap:wrap}
+.as-steps span{font-size:12px;padding:4px 10px;border-radius:99px;background:var(--surface-2);color:var(--muted)}
+.as-steps span.on{background:var(--accent-soft);color:var(--accent-ink);font-weight:600}
+.as-steps span.past{color:var(--ink)}
+@media (max-width:600px){.as-steps{display:none}}
+.as-help{color:var(--muted);margin-top:8px}
+.as-opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.as-opt{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:14px 16px;min-height:76px;border:1px solid var(--line);border-radius:14px;background:var(--bg);cursor:pointer;transition:border-color .15s,background .15s}
+.as-opt b{font-size:17px;font-weight:600}
+.as-opt small{color:var(--muted);font-size:13px;padding-right:22px}
+.as-opt .k{position:absolute;top:10px;right:12px;font:500 12px var(--font-mono);color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:0 6px}
+.as-opt:hover{border-color:var(--accent)}
+.as-opt[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);box-shadow:inset 0 0 0 1px var(--accent)}
+@media (hover:none){.as-opt .k,.as-tip{display:none}}
+.as-hero{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center}
+@media (max-width:600px){.as-hero{grid-template-columns:1fr;justify-items:start}}
+.as-band{font-family:var(--font-display);font-size:26px;font-weight:700;letter-spacing:-.02em}
+.as-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px}
+.as-kpi{background:var(--surface-2);border-radius:12px;padding:10px 14px;display:flex;flex-direction:column;gap:2px}
+.as-kpi b{font-family:var(--font-display);font-size:26px;line-height:1.1}
+.as-kpi span{font-size:13px;color:var(--muted)}
+.as-note{background:var(--med-bg);color:var(--med);padding:12px 14px;border-radius:12px;font-size:14.5px}
+.as-bars{display:flex;flex-direction:column;gap:16px}
+.as-bl{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:15px;margin-bottom:6px}
+.as-bl span{color:var(--muted);font-size:14px}
+.as-bt{height:10px;border-radius:99px;background:var(--surface-2);overflow:hidden}
+.as-bt i{display:block;height:100%;border-radius:99px}
+.as-gh{font-family:var(--font-display);font-size:18px;font-weight:600;margin-top:6px}
+.as-item{border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px;background:var(--bg)}
+.as-item.done{opacity:.6}
+.as-item.done h3{text-decoration:line-through}
+.as-item h3{font-size:19px;font-weight:600;letter-spacing:-.01em}
+.as-meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.as-why{color:var(--muted);font-size:15px}
+.as-item ul,.as-good{list-style:disc;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:15px}
+.as-foot{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.as-done{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer;font-weight:500}
+.as-done input{width:20px;height:20px;accent-color:var(--accent);margin:0}
+.as-progress{font-size:14.5px;color:var(--muted);text-align:center}
+.as-copybox{width:100%;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:12px;font:13px/1.5 var(--font-mono);resize:vertical}
+.as-list{list-style:disc;padding-left:20px;display:flex;flex-direction:column;gap:6px;color:var(--muted);font-size:15.5px}
+@media print{
+ body{--bg:#fff;--surface:#fff;--surface-2:#eee;--ink:#000;--muted:#333;--line:#bbb;--accent:#1B38BD;--accent-ink:#1B38BD;--accent-soft:#eee;--ok:#05603A;--med:#6B4E00;--high:#8A3B00;--crit:#A3190F;--med-bg:#fff3c4;color-scheme:light;background:#fff}
+ body::before{display:none}
+ .site-head,.foot,.cta,.as-noprint,#view-home,#view-test,#view-demo{display:none!important}
+ .as-card,.as-item{break-inside:avoid;box-shadow:none}
+ .app{padding:0}
+ .as-bt i,.as-prog i,.as-tool,.pill{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
 </style>
 </head>
 <body>
@@ -229,11 +304,12 @@ textarea{width:100%;min-height:320px;resize:vertical;background:var(--code-bg);c
     </button>
     <nav class="nav" aria-label="Main">
       <button type="button" data-go="how">How it works</button>
+      <button type="button" data-route="check">Assessment</button>
       <button type="button" data-route="test">Test your code</button>
       <button type="button" data-go="plans">Plans</button>
       <button type="button" data-go="faq">FAQ</button>
     </nav>
-    <div class="head-cta"><button class="btn btn-pri btn-sm" type="button" data-route="test">Analyze my code</button></div>
+    <div class="head-cta"><button class="btn btn-pri btn-sm" type="button" data-route="check">Start assessment</button></div>
   </div>
 </div>
 
@@ -242,11 +318,10 @@ textarea{width:100%;min-height:320px;resize:vertical;background:var(--code-bg);c
     <div class="wrap hero-grid">
       <div style="display:flex;flex-direction:column;gap:28px;min-width:0">
         <span class="chip" style="align-self:flex-start"><i></i>Affordable Cybersecurity. Smarter Businesses.</span>
-        <h1>Your code has flaws. See <em>where</em>, understand and fix them.</h1>
-        <p class="lead">Paste code from your website or online store. SecureBiz flags risky lines, explains each one in plain English and suggests how to fix it.</p>
-        <div class="hero-actions"><button class="btn btn-pri btn-lg" type="button" data-route="test">Test my code</button><button class="btn btn-sec btn-lg" type="button" data-route="demo">See the fix demo</button></div>
+        <h1>Find your security gaps. Then <em>fix</em> them.</h1>
+        <p class="lead">Answer a few questions about your business security habits to get a clear report. Or paste your code to find risky lines and see how to fix them.</p>
+        <div class="hero-actions"><button class="btn btn-pri btn-lg" type="button" data-route="check">Start security assessment</button><button class="btn btn-sec btn-lg" type="button" data-route="test">Test my code</button></div>
         <p class="fine">Nothing to install. Prototype for small businesses.</p>
-        <button class="btn btn-sec" style="align-self:flex-start" type="button" data-route="check">Business security checklist</button>
       </div>
       <div style="min-width:0">
         <div class="code-card" aria-label="Analysis example">
@@ -265,25 +340,37 @@ textarea{width:100%;min-height:320px;resize:vertical;background:var(--code-bg);c
   <section class="sec band" id="how"><div class="wrap">
     <div class="sec-head"><span class="eyebrow">How it works</span><h2>Three steps, no security expertise needed.</h2></div>
     <div class="steps">
-      <div class="step"><small>Step 1</small><h3>Send your code</h3><p>Paste a snippet or open a file. In this prototype, your code stays in your browser.</p></div>
-      <div class="step"><small>Step 2</small><h3>Review the alerts</h3><p>The prototype checks for common risky patterns and marks the suspicious lines.</p></div>
-      <div class="step"><small>Step 3</small><h3>Fix with guidance</h3><p>Each alert has a simple explanation and a suggested fix. Pro is designed to deliver fixes to your repository for review.</p></div>
+      <div class="step"><small>Step 1</small><h3>Take the assessment</h3><p>Answer simple questions about your business security habits. Nothing is saved or sent.</p></div>
+      <div class="step"><small>Step 2</small><h3>Get your report</h3><p>See your score, a breakdown by area and a prioritized action plan.</p></div>
+      <div class="step"><small>Step 3</small><h3>Fix the gaps</h3><p>Follow step-by-step guidance, and paste your code to find risky lines. Pro is designed to deliver fixes to your repository for review.</p></div>
     </div>
+  </div></section>
+
+  <section class="sec" id="assessment"><div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Security assessment</span><h2>Answer questions about your habits. Get a clear report.</h2><p>Takes about 5 minutes. No technical knowledge needed.</p></div>
+    <div class="bento">
+      <div class="tile t-a"><h3>What we ask about</h3><p>Questions adapt to the tools you use, so you only answer what applies to your business.</p>
+        <div class="cats" style="margin-top:0"><span>Accounts &amp; passwords</span><span>Email &amp; phishing</span><span>Devices &amp; updates</span><span>Data &amp; backups</span><span>Payments</span><span>Website &amp; code</span><span>Team &amp; access</span><span>Preparedness</span></div></div>
+      <div class="tile t-b"><h3>What you get</h3>
+        <ul class="as-list"><li>A security score out of 100</li><li>A score for each area, so you see where you are weakest</li><li>Your top three priorities, ranked by impact</li><li>An action plan with simple steps and checkboxes</li><li>A report you can print, save as PDF or copy</li></ul></div>
+    </div>
+    <div class="hero-actions" style="margin-top:28px"><button class="btn btn-pri btn-lg" type="button" data-route="check">Start the assessment</button></div>
   </div></section>
 
   <section class="sec band" id="plans"><div class="wrap">
     <div class="sec-head"><span class="eyebrow">Plans</span><h2>Find the risks. Go Pro to fix them in your repository.</h2><p>A free introductory test, then three monthly plans.</p></div>
     <div class="plans">
-      <div class="plan"><div><h3 style="font-size:22px">Starter</h3><div class="price">R$29<small>/month</small></div></div><ul style="display:flex;flex-direction:column;gap:10px"><li>Basic assessment</li><li>Personalized recommendations</li><li>Essential guides</li><li>Security checklist</li></ul><button class="btn btn-sec" type="button" data-route="test">Try the test</button></div>
-      <div class="plan"><div><h3 style="font-size:22px">Growth</h3><div class="price">R$59<small>/month</small></div></div><ul style="display:flex;flex-direction:column;gap:10px"><li>Everything in Starter</li><li>Monthly checkups</li><li>More detailed recommendations</li><li>Progress tracking</li><li>Additional materials</li></ul><button class="btn btn-sec" type="button" data-route="test">Try the test</button></div>
+      <div class="plan"><div><h3 style="font-size:22px">Starter</h3><div class="price">R$29<small>/month</small></div></div><ul style="display:flex;flex-direction:column;gap:10px"><li>Basic assessment</li><li>Personalized recommendations</li><li>Essential guides</li><li>Security checklist</li></ul><button class="btn btn-sec" type="button" data-route="check">Try the assessment</button></div>
+      <div class="plan"><div><h3 style="font-size:22px">Growth</h3><div class="price">R$59<small>/month</small></div></div><ul style="display:flex;flex-direction:column;gap:10px"><li>Everything in Starter</li><li>Monthly checkups</li><li>More detailed recommendations</li><li>Progress tracking</li><li>Additional materials</li></ul><button class="btn btn-sec" type="button" data-route="check">Try the assessment</button></div>
       <div class="plan feat"><div><h3 style="font-size:22px">Pro</h3><div class="price">R$99<small>/month</small></div></div><ul style="display:flex;flex-direction:column;gap:10px"><li>Everything in Growth</li><li>Fixes in your repository through pull requests</li><li>Priority guidance</li><li>Detailed reports</li><li>Employee education resources</li><li>More frequent reviews</li></ul><button class="btn btn-pri" type="button" data-route="repo">See Pro repo fix</button></div>
     </div>
-    <p class="note"></p>
+    <p class="note">Planned pricing and features for this academic project. No payment is collected and no repository is connected.</p>
   </div></section>
 
   <section class="sec" id="faq"><div class="wrap">
     <div class="sec-head"><span class="eyebrow">FAQ</span><h2>What to know before using it.</h2></div>
     <div class="faq">
+      <details><summary>How is the assessment score calculated?</summary><p>Each answer earns points: Yes counts fully, Partly counts half, and No or Not sure count zero. More important practices count more. The score reflects only your answers. It is not an audit, and a high score does not mean your business is fully protected.</p></details>
       <details><summary>Do I need to know how to code?</summary><p>The alerts use simple language. To change your code, review the suggestion yourself or share it with whoever maintains your site.</p></details>
       <details><summary>How does the code test work?</summary><p>It uses a small set of fixed text-pattern rules for PHP and JavaScript. It is not machine learning. It can miss problems or raise false alarms, and finding nothing does not mean the code is secure.</p></details>
       <details><summary>Does SecureBiz change my repository by itself?</summary><p>The Pro design proposes changes in a pull request for you to review. This prototype only simulates it.</p></details>
@@ -293,7 +380,7 @@ textarea{width:100%;min-height:320px;resize:vertical;background:var(--code-bg);c
   </div></section>
 
   <div class="wrap">
-    <div class="cta"><h2>Find risky lines in your code before someone else does.</h2><button class="btn btn-lg" type="button" data-route="test">Test my code</button></div>
+    <div class="cta"><h2>Find your security gaps before someone else does.</h2><button class="btn btn-lg" type="button" data-route="check">Start the assessment</button></div>
     <footer class="foot"><div class="brand" style="font-size:18px">SecureBiz</div><p>An educational guidance platform. It does not replace professional cybersecurity services and does not guarantee protection against attacks.</p></footer>
   </div>
 </main>
@@ -352,7 +439,7 @@ textarea{width:100%;min-height:320px;resize:vertical;background:var(--code-bg);c
   </div>
 </main>
 
-<main id="view-check" class="hidden"><div class="wrap app" style="max-width:820px"><div id="view" aria-live="polite"></div></div></main>
+<main id="view-check" class="hidden"><div class="wrap app" style="max-width:920px"><div id="view" aria-live="polite"></div></div></main>
 
 <script>
 (function(){
@@ -523,87 +610,502 @@ textarea{width:100%;min-height:320px;resize:vertical;background:var(--code-bg);c
 </script>
 <script>
 (function(){
-/* Question: need = tool or condition required; w = weight (3 = high priority) */
-var Q=[
- {id:'mfa',w:3,topic:'Multi-factor authentication',q:'Is multi-factor authentication (a second login step) on for your email and main business accounts?',why:'A stolen password alone is then much less likely to open your account.',steps:['Start with your business email','Then protect social media, banking and cloud accounts','Prefer an authenticator app and keep recovery codes safe']},
- {id:'pass',w:3,topic:'Passwords',q:'Does each important account have its own strong password?',why:'When passwords are reused, one leak can open several accounts.',steps:['Use a password manager','Replace reused passwords, starting with email','Use long passphrases']},
- {id:'backup',w:3,topic:'Backups',q:'Do you back up important data regularly and test that you can restore it?',why:'Backups help you keep working after a loss, mistake or attack.',steps:['Schedule automatic backups','Keep one copy separate from your main devices and accounts','Test a restore every month']},
- {id:'phish',w:3,topic:'Phishing',q:'Do you check unexpected links, payment requests and messages before acting?',why:'Fake messages are a common way to steal accounts and money.',steps:['Confirm urgent requests through a contact you already know','Check the sender and the web address','Never share login or verification codes']},
- {id:'update',w:2,topic:'Updates',q:'Are your phones, computers and apps kept up to date?',why:'Updates fix known security weaknesses.',steps:['Turn on automatic updates','Remove apps you no longer use','Replace devices that no longer receive updates']},
- {id:'data',w:2,topic:'Customer data (LGPD)',q:'Do you collect only the customer data you need and limit who can see it?',why:'Less data and less access mean less exposure. The LGPD applies to personal data processing.',steps:['List the personal data you keep and why','Delete what you no longer need, respecting legal retention duties','Publish a clear privacy notice']},
- {id:'pay',w:3,need:'pay',topic:'Online payments',q:'Do you confirm payments in your bank or payment provider before delivering?',why:'Screenshots and messages about payments can be faked.',steps:['Check the balance or transaction in the official app','Turn on transaction alerts','Limit who can issue refunds or change payment details']},
- {id:'cloud',w:2,need:'cloud',topic:'Cloud storage',q:'Do you review who has access to your shared files and folders?',why:'Old links and former collaborators may still have access.',steps:['Remove public links you do not need','Remove people who no longer work with you','Review access every three months']},
- {id:'web',w:2,need:'web',topic:'Website or online store',q:'Are your website administrator accounts, platform and plugins protected and updated?',why:'A neglected website can expose customers and interrupt sales.',steps:['Use a separate login for each administrator','Update the platform and plugins','Ask a professional for help if you manage your own server']},
- {id:'team',w:2,need:'team',topic:'Team awareness and access',q:'Does your team receive security guidance and lose access when they leave?',why:'Everyone with access helps protect the business.',steps:['Give each person an individual account','Hold a short phishing and password lesson','Keep an offboarding checklist']}
+"use strict";
+var $=function(id){return document.getElementById(id)};
+function esc(t){return String(t).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+
+var CATS=[
+ {id:"acc",name:"Accounts & passwords"},
+ {id:"mail",name:"Email & phishing"},
+ {id:"dev",name:"Devices & updates"},
+ {id:"data",name:"Data & backups"},
+ {id:"pay",name:"Payments"},
+ {id:"web",name:"Website & code"},
+ {id:"team",name:"Team & access"},
+ {id:"resp",name:"Preparedness"}
 ];
-var TOOLS={social:'Instagram / social media',chat:'WhatsApp',pay:'Online payments',cloud:'Cloud storage',web:'Website or online store'};
-var CHOICES=[['Yes',1],['Partly',.5],['No',0],['Not sure',0]];
-var s={name:'',type:'Online store',size:'Just me',plan:'Free test',tools:{},ans:{},done:{},i:0,list:[],prev:null,last:null};
-var view=document.getElementById('view');
-function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function options(list,v){return list.map(function(o){return '<option'+(o===v?' selected':'')+'>'+o+'</option>'}).join('')}
+var TOOLS=[["social","Instagram / social media"],["chat","WhatsApp"],["pay","Online payments (cards, Pix, links)"],["cloud","Cloud storage and shared files"],["web","Website or online store"]];
+var TYPES=["Online store","Startup","Service provider / local business","Freelancer","Digital creator","Other"];
+var SIZES=["Just me","2 to 9 people","10 to 49 people","50 or more"];
+var CH=[
+ {t:"Yes",d:"This is in place",v:1},
+ {t:"Partly",d:"Some accounts, or only sometimes",v:0.5},
+ {t:"No",d:"This is not in place",v:0},
+ {t:"Not sure",d:"I would need to check",v:0}
+];
+var EFFORT={Quick:"Quick win, under an hour",Medium:"Takes a few hours",Ongoing:"Ongoing habit"};
 
-function profile(){
-  view.innerHTML='<div class="box"><h2>Your business profile</h2><p class="small">No password or payment details needed.</p>'+
-  '<label class="field">Business name (optional)<input type="text" id="name" value="'+esc(s.name)+'"></label>'+
-  '<label class="field">Business type<select id="type">'+options(['Online store','Startup','Service provider / local business','Freelancer','Digital creator','Other'],s.type)+'</select></label>'+
-  '<label class="field">Team size<select id="size">'+options(['Just me','2 to 9 people','10 to 49 people','50 or more'],s.size)+'</select></label>'+
-  '<label class="field">Plan to explore<select id="plan">'+options(['Free test','Starter','Growth','Pro'],s.plan)+'</select></label>'+
-  '<div><p style="margin-bottom:8px">Which tools does your business use?</p><div class="opts">'+Object.keys(TOOLS).map(function(k){return '<button type="button" class="opt" data-tool="'+k+'" aria-pressed="'+!!s.tools[k]+'">'+TOOLS[k]+'</button>'}).join('')+'</div></div>'+
-  '<div class="acts"><button type="button" class="btn btn-pri" data-a="begin">Continue</button><button type="button" class="btn btn-sec" data-a="example">Use example profile</button></div></div>';
+var s={stage:"intro",name:"",type:"Online store",size:"Just me",tools:{},ans:{},done:{},i:0,list:[],prev:null,last:null};
+var view=$("view");
+
+/* w = impact weight (3 high, 2 medium, 1 low). need = shows only when it applies to the business. */
+var Q=[
+ {id:"a1",cat:"acc",w:3,effort:"Quick",
+  q:"Is two-step verification (MFA) turned on for your business email?",
+  help:"Your email can reset almost every other account, so protect it first.",
+  title:"Turn on two-step verification for your email",
+  why:"If someone steals or guesses your email password, they can reset your other accounts. A second step stops most of these takeovers.",
+  steps:["Open your email account's security settings and turn on two-step verification.","Choose an authenticator app if it is offered. Text-message codes are better than nothing but easier to intercept.","Save the backup codes somewhere safe, not inside the same email account."],
+  good:"Your business email uses two-step verification"},
+ {id:"a2",cat:"acc",w:2,effort:"Quick",
+  q:"Is two-step verification turned on for your bank, payment and cloud accounts?",
+  help:"These accounts hold your money and your customers' information.",
+  title:"Add two-step verification to money and data accounts",
+  why:"After email, these are the accounts attackers want most. Two-step verification protects them even if a password leaks.",
+  steps:["Start with your bank and payment provider apps.","Then turn it on for cloud storage, accounting tools and any store admin account.","Look under Security or Login settings in each service."],
+  good:"Bank, payment and cloud accounts use two-step verification"},
+ {id:"s1",cat:"acc",w:2,effort:"Quick",need:function(){return s.tools.social||s.tools.chat},
+  q:"Do your social media and WhatsApp business accounts have two-step verification turned on?",
+  help:"Hijacked accounts are often used to scam your own customers.",
+  title:"Protect your social media and WhatsApp accounts",
+  why:"A taken-over Instagram or WhatsApp account lets scammers message your customers in your name and damages trust.",
+  steps:["Turn on two-step verification in the Instagram or Facebook security settings.","In WhatsApp, turn on two-step verification and set a PIN.","Check the list of logged-in devices and remove any you do not recognize."],
+  good:"Social media and WhatsApp accounts use two-step verification"},
+ {id:"a3",cat:"acc",w:3,effort:"Medium",
+  q:"Does each important account have its own strong password that you never reuse?",
+  help:"Reused passwords turn one data leak into many break-ins.",
+  title:"Stop reusing passwords",
+  why:"When one website leaks passwords, criminals try the same email and password on other services.",
+  steps:["List your most important accounts: email, bank, store, social media and cloud.","Change reused passwords one at a time, starting with email.","Use long passphrases of four or more random words, or let a password manager generate them."],
+  good:"Important accounts have unique passwords"},
+ {id:"a4",cat:"acc",w:2,effort:"Quick",
+  q:"Do you use a password manager instead of notes, chats or a spreadsheet?",
+  help:"A manager creates and remembers a different password for every account.",
+  title:"Use a password manager",
+  why:"Unique strong passwords are only realistic if something remembers them for you. Passwords in notes or chats are easy to steal.",
+  steps:["Choose a reputable password manager. Many have free or low-cost plans.","Protect it with a long master passphrase and two-step verification.","Delete passwords from notes, chat messages and spreadsheets once they are moved."],
+  good:"Passwords are stored in a password manager"},
+
+ {id:"e1",cat:"mail",w:3,effort:"Ongoing",
+  q:"Before you click a link or act on an urgent request about money or logins, do you check it another way?",
+  help:"For example, by calling the person on a number you already have.",
+  title:"Verify urgent requests before acting",
+  why:"Fake messages that rush you to pay, log in or share information are a common way small businesses lose money and accounts.",
+  steps:["Slow down on anything urgent that involves money, passwords or account access.","Confirm through a different channel, such as a call to a known number.","Open websites by typing the address or using a saved bookmark, not the link in the message."],
+  good:"You verify urgent requests before acting"},
+ {id:"e2",cat:"mail",w:3,effort:"Quick",
+  q:"Do you keep verification codes and passwords private, even from someone who says they are from your bank, a platform or support?",
+  help:"Real providers do not ask you to read out a login code.",
+  title:"Never share verification codes or passwords",
+  why:"Anyone who asks for a login code is trying to take over your account, even if they sound official.",
+  steps:["Treat every code like a password.","If someone asks for a code, hang up and call the provider on its official number.","Teach everyone who uses the account the same rule."],
+  good:"You never share verification codes or passwords"},
+
+ {id:"d1",cat:"dev",w:2,effort:"Quick",
+  q:"Are your phones, computers and apps set to update automatically?",
+  help:"Updates fix security holes that attackers already know about.",
+  title:"Turn on automatic updates",
+  why:"Attackers actively use known weaknesses in outdated software. Updates close them.",
+  steps:["Turn on automatic updates for phones, computers and key apps.","Restart when asked so updates can finish.","Replace devices that no longer receive updates."],
+  good:"Devices and apps update automatically"},
+ {id:"d2",cat:"dev",w:2,effort:"Quick",
+  q:"Do all work phones and computers lock automatically with a PIN, password or fingerprint?",
+  help:"This includes personal phones that open business email or chats.",
+  title:"Lock every work device",
+  why:"A lost or unattended device without a lock gives direct access to email, files and accounts.",
+  steps:["Set the screen to lock after a minute or two.","Use a PIN of six or more digits or a password, not a simple pattern.","Turn on device encryption, such as BitLocker on Windows or FileVault on Mac."],
+  good:"Work devices lock automatically"},
+ {id:"d3",cat:"dev",w:2,effort:"Medium",
+  q:"Do your computers have antivirus or built-in protection (such as Microsoft Defender) turned on?",
+  help:"SecureBiz complements antivirus software. It does not replace it.",
+  title:"Keep antivirus protection turned on",
+  why:"Antivirus blocks many known malicious files and websites.",
+  steps:["Check that Windows Security, the built-in protection on your Mac or your chosen antivirus is on and up to date.","Run one full scan.","Install apps only from official stores or the vendor's website."],
+  good:"Antivirus or built-in protection is on"},
+ {id:"d4",cat:"dev",w:2,effort:"Medium",
+  q:"If a phone or laptop were lost or stolen, could you lock or erase it remotely?",
+  help:"Lost devices are a common way for business data to leak.",
+  title:"Prepare to lock or erase a lost device",
+  why:"Remote lock limits the damage when a device with business accounts goes missing.",
+  steps:["Turn on Find My Device (Android and Windows) or Find My (Apple).","Know how to sign out of your accounts from another device.","Keep a list of the accounts used on each device so you can change those passwords quickly."],
+  good:"You can lock or erase a lost device"},
+
+ {id:"b1",cat:"data",w:3,effort:"Medium",
+  q:"Are your important business files and data backed up automatically?",
+  help:"Think customer lists, orders, accounting files and photos.",
+  title:"Set up automatic backups",
+  why:"Backups let you keep working after a mistake, a broken device or ransomware.",
+  steps:["List what you cannot afford to lose.","Use an automatic backup service or a sync service that keeps older versions.","Check once a month that the latest backup actually ran."],
+  good:"Important data is backed up automatically"},
+ {id:"b2",cat:"data",w:2,effort:"Medium",
+  q:"Is one backup kept separate from your main devices and accounts, and have you tested restoring from it?",
+  help:"A backup that is always connected can be damaged along with the original.",
+  title:"Keep a separate backup and test it",
+  why:"Backups connected to the same computer or account can be lost or encrypted together with the originals. Untested backups often fail when they are needed.",
+  steps:["Keep one copy offline or in a different account.","Restore a few files to prove the backup works.","Repeat the test every few months."],
+  good:"You keep a separate backup and have tested it"},
+ {id:"b3",cat:"data",w:2,effort:"Medium",
+  q:"Do you collect and keep only the customer data you really need?",
+  help:"Data you do not hold cannot be leaked.",
+  title:"Collect and keep less customer data",
+  why:"Less data means less to lose. Brazil's LGPD also expects personal data to be limited to what is necessary.",
+  steps:["List the personal data you collect and the reason for each item.","Stop collecting or delete what you do not need, respecting any legal duty to keep records.","Limit who can open customer lists and exports."],
+  good:"You collect only the customer data you need"},
+ {id:"b4",cat:"data",w:2,effort:"Quick",need:function(){return s.tools.cloud},
+  q:"Do you review who can open your shared files and folders?",
+  help:"Old public links and former partners often keep access for years.",
+  title:"Review who can open your shared files",
+  why:"Forgotten sharing links and old collaborators are an easy way for private files to be seen.",
+  steps:["Remove \"anyone with the link\" access you no longer need.","Remove people who no longer work with you.","Repeat this review every three months."],
+  good:"You review who can open shared files"},
+
+ {id:"p1",cat:"pay",w:3,effort:"Quick",need:function(){return s.tools.pay},
+  q:"Do you confirm a payment in your bank or payment app before delivering or sending goods?",
+  help:"Screenshots and \"proof of payment\" messages can be faked.",
+  title:"Confirm payments in the official app",
+  why:"Fake payment confirmations are a common way to trick online sellers into sending goods.",
+  steps:["Check the transaction in your bank or payment provider's own app.","Do not rely on screenshots, emails or messages alone.","Deliver only after the payment shows as confirmed."],
+  good:"You confirm payments in the official app"},
+ {id:"p2",cat:"pay",w:2,effort:"Quick",need:function(){return s.tools.pay},
+  q:"Do you have transaction alerts on and sensible limits for transfers and Pix?",
+  help:"Alerts show suspicious activity fast. Limits cap the loss.",
+  title:"Set alerts and limits on payments",
+  why:"If someone gets into your account, alerts help you notice quickly and limits reduce how much can be taken.",
+  steps:["Turn on notifications for every transaction.","Set daily and nighttime limits for Pix and transfers in your bank app.","Ask your bank about extra protection for business accounts."],
+  good:"Payment alerts and limits are set"},
+ {id:"p3",cat:"pay",w:2,effort:"Medium",need:function(){return s.tools.pay},
+  q:"Do you double-check any request to change bank details or to issue a refund?",
+  help:"Scammers pretend to be suppliers or customers to redirect money.",
+  title:"Double-check changes to payment details and refunds",
+  why:"Requests to change account details or to refund to a different account are a typical fraud pattern.",
+  steps:["Confirm bank detail changes by phone, using a number you already trust.","Limit who can issue refunds.","Keep a record of each change and who approved it."],
+  good:"You double-check payment detail changes and refunds"},
+ {id:"p4",cat:"pay",w:3,effort:"Medium",need:function(){return s.tools.pay},
+  q:"Do you use a trusted payment provider so card numbers are never stored on your own devices or site?",
+  help:"Storing card numbers yourself makes you a target.",
+  title:"Keep card data with a trusted payment provider",
+  why:"If you store card numbers, a leak is far more serious and you take on strict obligations.",
+  steps:["Use a payment provider's hosted checkout or payment links.","Never keep card numbers in spreadsheets, chats or notes.","If you already have some, delete them securely."],
+  good:"Card data stays with a trusted payment provider"},
+
+ {id:"w1",cat:"web",w:3,effort:"Quick",need:function(){return s.tools.web},
+  q:"Do website admin accounts have strong passwords, two-step verification and a separate login for each person?",
+  help:"Admin access lets someone change the site or reach customer data.",
+  title:"Protect website admin accounts",
+  why:"An attacker with admin access can change the site, steal customer data or add malware.",
+  steps:["Give each person their own admin account.","Turn on two-step verification where the platform offers it.","Remove admin accounts for people who no longer need them."],
+  good:"Website admin accounts are well protected"},
+ {id:"w2",cat:"web",w:3,effort:"Ongoing",need:function(){return s.tools.web},
+  q:"Do you keep your website platform, plugins and themes updated?",
+  help:"Outdated plugins are one of the most common ways sites get hacked.",
+  title:"Keep the website platform and plugins updated",
+  why:"Old plugins and themes contain known weaknesses that attackers scan for automatically.",
+  steps:["Update the platform, plugins and themes regularly, ideally after a backup.","Delete plugins and themes you no longer use.","Choose only well-maintained plugins from trusted sources."],
+  good:"The website platform and plugins are kept updated"},
+ {id:"w3",cat:"web",w:2,effort:"Quick",need:function(){return s.tools.web},
+  q:"Does every page of your website use HTTPS (the padlock in the browser)?",
+  help:"HTTPS protects logins and customer data between the visitor and your site.",
+  title:"Use HTTPS on the whole website",
+  why:"Without HTTPS, information typed on your site can be read or changed on the way.",
+  steps:["Turn on the free certificate your hosting provider offers.","Redirect every http address to https.","Check that no page shows a \"not secure\" warning."],
+  good:"The whole website uses HTTPS"},
+ {id:"w4",cat:"web",w:2,effort:"Medium",need:function(){return s.tools.web},
+  q:"If someone builds or edits your site, are passwords and keys kept out of the code, and are changes reviewed?",
+  help:"This also applies if you edit the code yourself.",
+  title:"Keep secrets out of the code and review changes",
+  why:"Passwords written into code leak when the code is shared or copied, and unreviewed changes can introduce weaknesses.",
+  steps:["Store passwords and keys in environment settings, not in code files.","Ask your developer to review sensitive areas such as logins, forms and uploads.","Paste a few key files into the SecureBiz code test to look for risky lines."],
+  link:["test","Open the code test"],
+  good:"Secrets are kept out of the code and changes are reviewed"},
+
+ {id:"t1",cat:"team",w:2,effort:"Quick",need:function(){return s.size!=="Just me"},
+  q:"Does each person use their own account instead of shared logins?",
+  help:"Shared logins make it impossible to know who did what.",
+  title:"End shared logins",
+  why:"With a shared login you cannot remove one person's access, and you cannot tell who made a change.",
+  steps:["Create an individual account for each person.","Use team or role features in your tools instead of sharing one password.","If a shared account is unavoidable, keep it in a password manager and change it when someone leaves."],
+  good:"Everyone has their own accounts"},
+ {id:"t2",cat:"team",w:3,effort:"Quick",need:function(){return s.size!=="Just me"},
+  q:"When someone leaves or stops working with you, do you remove their access the same day?",
+  help:"This includes contractors, freelancers and former partners.",
+  title:"Remove access the same day someone leaves",
+  why:"Former team members with active access are a common and avoidable risk.",
+  steps:["Keep a simple list of who has access to what.","On the last day, remove accounts, shared files and devices.","Change any shared password they knew."],
+  good:"Access is removed the same day someone leaves"},
+ {id:"t3",cat:"team",w:2,effort:"Ongoing",need:function(){return s.size!=="Just me"},
+  q:"In the past year, has your team received simple guidance on phishing and passwords?",
+  help:"Even a short talk makes a difference.",
+  title:"Give the team simple security training",
+  why:"Verizon's 2025 breach report found a human element in about 60% of confirmed breaches, so everyday habits matter.",
+  steps:["Hold a 20-minute session on phishing and password habits.","Share one real example of a fake message.","Make it easy to report something suspicious without blame."],
+  good:"Your team has received security guidance"},
+
+ {id:"r1",cat:"resp",w:2,effort:"Medium",
+  q:"Do you have a short plan for what to do if an account is hacked, including who to contact?",
+  help:"Even a one-page checklist helps when you are under stress.",
+  title:"Write a short incident checklist",
+  why:"Acting quickly and calmly limits the damage when something goes wrong.",
+  steps:["Write the first steps: change the password, sign out all devices, tell the provider.","Keep contact details for your bank, domain host and key platforms.","Decide who is responsible and keep the checklist somewhere you can reach without your main accounts."],
+  good:"You have a plan for a hacked account"},
+ {id:"r2",cat:"resp",w:2,effort:"Quick",
+  q:"Have you turned on login and security alerts for your key accounts?",
+  help:"Alerts tell you about new logins and password changes.",
+  title:"Turn on login and security alerts",
+  why:"Alerts help you notice a break-in early, when it is easiest to stop.",
+  steps:["Turn on new-login and password-change alerts for email, bank and social accounts.","Send them to an address you check often.","Act the same day on anything you do not recognize."],
+  good:"Login and security alerts are on"}
+];
+
+function build(){return Q.filter(function(q){return !q.need||q.need()})}
+function val(q){return CH[s.ans[q.id]].v}
+function pct(list,ov){
+  var g=0,m=0;
+  list.forEach(function(q){g+=q.w*((ov&&ov[q.id])?1:val(q));m+=q.w});
+  return m?Math.round(g/m*100):0;
 }
-function save(){['name','type','size','plan'].forEach(function(k){var e=document.getElementById(k);if(e)s[k]=e.value})}
-function begin(){
-  save();
-  s.list=Q.filter(function(q){return !q.need||(q.need==='team'?s.size!=='Just me':s.tools[q.need])});
-  s.ans={};s.done={};s.i=0;question();
+function band(n){
+  return n>=85?{t:"Strong foundations",c:"ok",w:"Strong"}:
+         n>=65?{t:"Good, with gaps",c:"med",w:"Good"}:
+         n>=40?{t:"Needs attention",c:"high",w:"Needs attention"}:
+               {t:"Many basics are missing",c:"crit",w:"At risk"};
 }
-function question(){
-  var q=s.list[s.i];
-  view.innerHTML='<div class="box"><p class="small">Question '+(s.i+1)+' of '+s.list.length+' | '+q.topic+'</p><div class="progress"><i style="width:'+(s.i/s.list.length*100)+'%"></i></div><h2>'+q.q+'</h2><div class="opts">'+
-  CHOICES.map(function(c,n){return '<button type="button" class="opt" data-ans="'+n+'" aria-pressed="'+(s.ans[q.id]===n)+'">'+c[0]+'</button>'}).join('')+
-  '</div><div><button type="button" class="btn btn-sec" data-a="back">Back</button></div></div>';
-}
-function calc(){
-  var got=0,max=0;s.list.forEach(function(q){got+=q.w*CHOICES[s.ans[q.id]][1];max+=q.w});
-  return Math.round(got/max*100);
-}
-function label(n){return n>=80?['Good practices in place','Good']:n>=50?['Room to improve','Medium']:['Needs attention','High']}
+function prio(g){return g.impact>=3?["High priority","crit"]:g.impact>=1.5?["Medium priority","med"]:["Low priority","low"]}
 function gaps(){
-  return s.list.filter(function(q){return CHOICES[s.ans[q.id]][1]<1}).map(function(q){
-    var v=CHOICES[s.ans[q.id]][1];return {q:q,p:(q.w===3&&v===0)?'High':'Medium',rank:q.w*(1-v)}
-  }).sort(function(a,b){return b.rank-a.rank});
+  var eo={Quick:0,Medium:1,Ongoing:2};
+  return s.list.map(function(q,i){return {q:q,v:val(q),impact:q.w*(1-val(q)),i:i,unsure:s.ans[q.id]===3}})
+    .filter(function(g){return g.v<1})
+    .sort(function(a,b){return b.impact-a.impact||eo[a.q.effort]-eo[b.q.effort]||a.i-b.i});
 }
-function report(){
-  var n=calc(),l=label(n),g=gaps();s.last=n;
-  var good=s.list.filter(function(q){return CHOICES[s.ans[q.id]][1]===1});
-  view.innerHTML='<div class="stack"><div class="box"><h2>Security report'+(s.name?' for '+esc(s.name):'')+'</h2><p class="small">'+esc(s.type)+' | '+esc(s.size)+' | '+esc(s.plan)+'</p>'+
-  '<div class="score"><div class="num '+l[1]+'">'+n+'<span style="font-size:20px">/100</span></div><div><h3>'+l[0]+'</h3>'+(s.prev!==null?'<p>Previous: '+s.prev+' | Change: '+(n-s.prev>0?'+':'')+(n-s.prev)+' points</p>':'')+'<p class="small">A guidance score based only on your answers. A high score does not mean your business is fully protected.</p></div></div></div>'+
-  '<div class="box"><h2>Your recommendations</h2>'+(g.length?g.map(function(x){return '<div class="item"><span class="tag '+x.p+'">'+x.p+' priority</span><h3>'+x.q.topic+'</h3><p>'+x.q.why+'</p><ul>'+x.q.steps.map(function(t){return '<li>'+t+'</li>'}).join('')+'</ul><label><input type="checkbox" data-done="'+x.q.id+'"'+(s.done[x.q.id]?' checked':'')+'> Mark as done</label></div>'}).join('')+'<p id="count" class="small"></p>':'<p>You answered yes to every question. Keep reviewing these practices regularly.</p>')+'</div>'+
-  (good.length?'<div class="box"><h3>Practices you reported</h3><ul>'+good.map(function(q){return '<li>'+q.topic+'</li>'}).join('')+'</ul></div>':'')+
-  '<div class="acts"><button type="button" class="btn btn-pri" data-a="again">Reassess</button><button type="button" class="btn btn-sec" data-a="edit">Edit profile</button><button type="button" class="btn btn-sec" data-route="home">Back to homepage</button></div></div>';
-  count();
+function cats(){
+  return CATS.map(function(c){
+    var l=s.list.filter(function(q){return q.cat===c.id});
+    return l.length?{c:c,score:pct(l)}:null;
+  }).filter(Boolean);
 }
-function count(){
-  var e=document.getElementById('count');if(!e)return;
-  var g=gaps();e.textContent=g.filter(function(x){return s.done[x.q.id]}).length+' of '+g.length+' actions marked as done. Reassess to update your score.';
+function options(list,v){return list.map(function(o){return "<option"+(o===v?" selected":"")+">"+esc(o)+"</option>"}).join("")}
+function focusH(){
+  window.scrollTo({top:0,left:0,behavior:"instant"});
+  var h=view.querySelector("h2");
+  if(h){h.setAttribute("tabindex","-1");try{h.focus({preventScroll:true})}catch(e){}}
+}
+function readForm(){
+  var n=$("as-name"),t=$("as-type"),z=$("as-size");
+  if(n)s.name=n.value.trim().slice(0,80);
+  if(t)s.type=t.value;
+  if(z)s.size=z.value;
+}
+function countText(){
+  var n=build().length,m=Math.max(3,Math.round(n/4));
+  return "Your assessment will have "+n+" questions and takes about "+m+" minutes.";
 }
 
-document.addEventListener('change',function(e){var k=e.target.dataset.done;if(k){s.done[k]=e.target.checked;count()}});
-window.checklist=function(){profile()};
-document.addEventListener('click',function(e){
-  var t=e.target.closest('#view button');if(!t)return;var d=t.dataset;
-  if(d.tool){s.tools[d.tool]=!s.tools[d.tool];t.setAttribute('aria-pressed',s.tools[d.tool])}
-  else if(d.ans!==undefined){s.ans[s.list[s.i].id]=+d.ans;s.i++;if(s.i<s.list.length)question();else{report();window.scrollTo(0,0)}}
-  else if(d.a==='begin'){s.prev=null;begin()}
-  else if(d.a==='example'){save();s.name="Mariana's Clothing Store";s.type='Online store';s.size='Just me';s.tools={social:true,chat:true,pay:true,cloud:true};profile()}
-  else if(d.a==='back'){if(s.i>0){s.i--;question()}else profile()}
-  else if(d.a==='again'){s.prev=s.last;begin();window.scrollTo(0,0)}
-  else if(d.a==='edit'){profile();window.scrollTo(0,0)}
+function intro(){
+  s.stage="intro";
+  var has=Object.keys(s.ans).length>0;
+  view.innerHTML='<div class="as-card">'+
+   '<div><span class="eyebrow">Security assessment</span>'+
+   '<h2 id="as-h" tabindex="-1" style="margin-top:8px">How strong are your business security habits?</h2></div>'+
+   '<p class="as-lead">Answer simple questions about passwords, email, devices, backups and more. You get a score, a breakdown by area and a prioritized action plan.</p>'+
+   '<ul class="as-facts"><li>No technical knowledge needed</li><li>Questions adapt to the tools you use</li><li>Answers stay on this page. Nothing is sent or saved</li></ul>'+
+   '<label class="as-field">Business name (optional)<input type="text" id="as-name" maxlength="80" autocomplete="off" value="'+esc(s.name)+'"></label>'+
+   '<div class="as-two"><label class="as-field">Business type<select id="as-type">'+options(TYPES,s.type)+'</select></label>'+
+   '<label class="as-field">Team size<select id="as-size">'+options(SIZES,s.size)+'</select></label></div>'+
+   '<div><p class="as-label" id="as-tl">Which of these does your business use?</p><div class="as-tools" role="group" aria-labelledby="as-tl">'+
+   TOOLS.map(function(t){return '<button type="button" class="as-tool" data-tool="'+t[0]+'" aria-pressed="'+!!s.tools[t[0]]+'">'+esc(t[1])+'</button>'}).join("")+
+   '</div><p class="fine" style="margin-top:8px">Your choices decide which questions appear.</p></div>'+
+   '<p class="as-count" id="as-n" role="status">'+countText()+'</p>'+
+   '<div class="as-nav"><button type="button" class="btn btn-pri btn-lg" data-a="start">'+(has?"Continue to questions":"Start assessment")+'</button>'+
+   '<button type="button" class="btn btn-sec btn-lg" data-a="example">Use example profile</button></div></div>';
+  focusH();
+}
+
+function start(){
+  readForm();
+  s.list=build();
+  s.i=0;
+  question();
+}
+
+function question(){
+  s.stage="q";
+  var q=s.list[s.i],tot=s.list.length,cur=s.ans[q.id];
+  var catName=CATS.filter(function(c){return c.id===q.cat})[0].name;
+  var present=CATS.filter(function(c){return s.list.some(function(x){return x.cat===c.id})});
+  var ci=present.map(function(c){return c.id}).indexOf(q.cat);
+  view.innerHTML='<div class="as-card">'+
+   '<div class="as-top"><span class="as-cat">'+esc(catName)+'</span><span>Question '+(s.i+1)+' of '+tot+'</span></div>'+
+   '<div class="as-prog" role="progressbar" aria-label="Assessment progress" aria-valuemin="0" aria-valuemax="'+tot+'" aria-valuenow="'+s.i+'"><i style="width:'+(s.i/tot*100)+'%"></i></div>'+
+   '<div class="as-steps" aria-hidden="true">'+present.map(function(c,k){return '<span class="'+(k===ci?"on":k<ci?"past":"")+'">'+esc(c.name)+'</span>'}).join("")+'</div>'+
+   '<div><h2 id="as-q" tabindex="-1">'+esc(q.q)+'</h2><p class="as-help">'+esc(q.help)+'</p></div>'+
+   '<div class="as-opts" role="group" aria-labelledby="as-q">'+CH.map(function(c,n){
+     return '<button type="button" class="as-opt" data-ans="'+n+'" aria-pressed="'+(cur===n)+'"><span class="k" aria-hidden="true">'+(n+1)+'</span><b>'+c.t+'</b><small>'+c.d+'</small></button>';
+   }).join("")+'</div>'+
+   '<div class="as-nav"><button type="button" class="btn btn-sec" data-a="back">Back</button>'+
+   (cur!==undefined?'<button type="button" class="btn btn-sec" data-a="next">'+(s.i===tot-1?"See report":"Next")+'</button>':"")+'</div>'+
+   '<p class="fine as-tip">Tip: press 1 to 4 on your keyboard to answer.</p></div>';
+  focusH();
+}
+
+function answer(n){
+  s.ans[s.list[s.i].id]=n;
+  advance();
+}
+function advance(){
+  if(s.i<s.list.length-1){s.i++;question()}else report();
+}
+
+function itemHtml(g){
+  var q=g.q,p=prio(g),steps=(g.unsure?["First, find out whether this is already in place."]:[]).concat(q.steps);
+  var cn=CATS.filter(function(c){return c.id===q.cat})[0].name;
+  return '<article class="as-item'+(s.done[q.id]?" done":"")+'" id="as-i-'+q.id+'">'+
+   '<div class="as-meta"><span class="pill p-'+p[1]+'">'+p[0]+'</span><span class="pill p-low">'+EFFORT[q.effort]+'</span>'+(g.unsure?'<span class="pill p-low">You were not sure</span>':"")+'<span class="fine">'+esc(cn)+'</span></div>'+
+   '<h3>'+esc(q.title)+'</h3><p class="as-why">'+esc(q.why)+'</p>'+
+   '<ul>'+steps.map(function(t){return "<li>"+esc(t)+"</li>"}).join("")+'</ul>'+
+   '<div class="as-foot"><label class="as-done"><input type="checkbox" data-done="'+q.id+'"'+(s.done[q.id]?" checked":"")+'> Mark as done</label>'+
+   (q.link?'<button class="btn btn-sec btn-sm" type="button" data-route="'+q.link[0]+'">'+esc(q.link[1])+'</button>':"")+'</div></article>';
+}
+
+function report(){
+  s.stage="report";
+  var n=pct(s.list),g=gaps(),cs=cats(),total=s.list.length;
+  var high=g.filter(function(x){return x.impact>=3}).length;
+  var med=g.filter(function(x){return x.impact>=1.5&&x.impact<3}).length;
+  var unsure=g.filter(function(x){return x.unsure}).length;
+  var inPlace=total-g.length;
+  var b=band(n);if(n>=85&&high)b=band(84);
+  s.last=n;
+  var off=(326.7*(1-n/100)).toFixed(1);
+  var top=g.slice(0,3),rest=g.slice(3);
+  var groups=[["Quick","Quick wins"],["Medium","Plan these for this month"],["Ongoing","Habits to build into your routine"]];
+  var date=new Date().toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});
+  var goodList=s.list.filter(function(q){return val(q)===1});
+  var hasWeb=!!s.tools.web;
+
+  var summary=g.length?
+    "<b>"+inPlace+" of "+total+"</b> practices are fully in place. "+g.length+" can be improved"+(high?", "+high+" of them with high priority":"")+"."
+    :"Every practice you were asked about is in place. Keep reviewing them regularly.";
+
+  var html='<div class="as-stack">'+
+  '<section class="as-card" aria-labelledby="as-h">'+
+   '<div><span class="eyebrow">Security report</span><h2 id="as-h" tabindex="-1" style="margin-top:8px">'+(s.name?esc(s.name):"Your business")+'</h2>'+
+   '<p class="fine">'+esc(s.type)+" · "+esc(s.size)+" · "+date+'</p></div>'+
+   '<div class="as-hero">'+
+    '<svg width="150" height="150" viewBox="0 0 120 120" role="img" aria-label="Security score '+n+' out of 100"><circle cx="60" cy="60" r="52" fill="none" stroke="var(--surface-2)" stroke-width="12"/><circle cx="60" cy="60" r="52" fill="none" stroke="var(--'+b.c+')" stroke-width="12" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="'+off+'" transform="rotate(-90 60 60)"/><text x="60" y="68" text-anchor="middle" font-family="Space Grotesk,sans-serif" font-size="36" font-weight="700" fill="var(--ink)">'+n+'</text><text x="60" y="86" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" fill="var(--muted)">out of 100</text></svg>'+
+    '<div class="as-stack" style="gap:12px">'+
+     '<h3 class="as-band" style="color:var(--'+b.c+')">'+b.t+'</h3>'+
+     '<p>'+summary+'</p>'+
+     '<div class="as-kpis">'+
+      '<div class="as-kpi"><b>'+high+'</b><span>High priority</span></div>'+
+      '<div class="as-kpi"><b>'+med+'</b><span>Medium priority</span></div>'+
+      '<div class="as-kpi"><b>'+inPlace+'</b><span>In place</span></div>'+
+      '<div class="as-kpi"><b id="as-proj">'+pct(s.list,s.done)+'</b><span>Score after your checked actions</span></div>'+
+     '</div>'+
+     (s.prev!==null?'<p class="fine">Previous attempt: '+s.prev+" · change: "+(n-s.prev>0?"+":"")+(n-s.prev)+" points</p>":"")+
+    '</div></div>'+
+   (n>=85&&high?'<p class="as-note">Your score is high, but '+high+' high-impact '+(high===1?"item is":"items are")+' missing. Treat '+(high===1?"it":"them")+' as urgent.</p>':"")+
+   (unsure?'<p class="as-note">'+unsure+(unsure===1?' answer was':' answers were')+' "Not sure". They count as gaps until you check them, and each has a first step to find out.</p>':"")+
+   '<div class="as-nav as-noprint"><button type="button" class="btn btn-pri" data-a="print">Print or save as PDF</button><button type="button" class="btn btn-sec" data-a="copy">Copy summary</button><button type="button" class="btn btn-sec" data-a="review">Edit answers</button><button type="button" class="btn btn-sec" data-a="again">Reassess</button></div>'+
+   '<div id="as-copy" role="status"></div>'+
+  '</section>'+
+
+  '<section class="as-card" aria-labelledby="as-cat-h"><h2 id="as-cat-h" class="as-h2">Your score by area</h2>'+
+   '<div class="as-bars">'+cs.map(function(x){var bb=band(x.score);
+     return '<div class="as-bar"><div class="as-bl"><b>'+esc(x.c.name)+'</b><span>'+x.score+'/100 · '+bb.w+'</span></div><div class="as-bt" role="img" aria-label="'+esc(x.c.name)+': '+x.score+' out of 100"><i style="width:'+x.score+'%;background:var(--'+bb.c+')"></i></div></div>';
+   }).join("")+'</div></section>';
+
+  if(!g.length){
+    html+='<section class="as-card"><h2 class="as-h2">No gaps found</h2><p>Your answers show every practice in place. Security changes over time, so repeat this assessment every few months or after you add new tools or people.</p></section>';
+  }else{
+    html+='<section class="as-card" aria-labelledby="as-top-h"><div><h2 id="as-top-h" class="as-h2">Start here</h2><p class="as-help">Your '+top.length+(top.length===1?" top priority":" top priorities")+', ranked by how much they reduce your risk.</p></div>'+top.map(itemHtml).join("")+'</section>';
+    if(rest.length){
+      html+='<section class="as-card" aria-labelledby="as-plan-h"><div><h2 id="as-plan-h" class="as-h2">Your action plan</h2><p class="as-help">The rest of your gaps, grouped by effort.</p></div>';
+      groups.forEach(function(gr){
+        var l=rest.filter(function(x){return x.q.effort===gr[0]});
+        if(l.length)html+='<h3 class="as-gh">'+gr[1]+' <span class="fine">('+l.length+')</span></h3>'+l.map(itemHtml).join("");
+      });
+      html+='</section>';
+    }
+    html+='<p class="as-progress as-noprint" id="as-dn" role="status"></p>';
+  }
+
+  html+='<section class="as-card" aria-labelledby="as-ok-h"><h2 id="as-ok-h" class="as-h2">What you are already doing well</h2>'+
+   (goodList.length?'<ul class="as-good">'+goodList.map(function(q){return "<li>"+esc(q.good)+"</li>"}).join("")+'</ul>':'<p>No practices are fully in place yet. Start with the first priority above. Each step you complete counts.</p>')+'</section>'+
+
+  '<section class="as-card as-noprint"><h2 class="as-h2">Next steps</h2><ul class="as-good"><li>Work through your priorities and tick each action when it is done.</li><li>Run this assessment again in about three months, or after you add new tools or people, to see your progress.</li></ul>'+
+   '<div class="as-nav">'+(hasWeb?'<button type="button" class="btn btn-sec" data-route="test">Check your website code</button>':"")+'<button type="button" class="btn btn-sec" data-route="home">Back to homepage</button></div></section>'+
+  '<p class="fine">This report is educational guidance based only on your answers. It does not scan your systems and is not a security audit or certification. Following it does not guarantee protection against attacks.</p>'+
+  '</div>';
+  view.innerHTML=html;
+  updateProgress();
+  focusH();
+}
+
+function updateProgress(){
+  var g=gaps(),d=g.filter(function(x){return s.done[x.q.id]}).length;
+  var p=$("as-proj");if(p)p.textContent=pct(s.list,s.done);
+  var c=$("as-dn");if(c)c.textContent=d+" of "+g.length+" actions marked as done";
+}
+
+function summaryText(){
+  var n=pct(s.list),g=gaps(),high=g.filter(function(x){return x.impact>=3}).length;
+  var b=band(n);if(n>=85&&high)b=band(84);
+  var L=["SecureBiz security assessment"+(s.name?" - "+s.name:""),"Score: "+n+"/100 ("+b.t+")","","By area:"];
+  cats().forEach(function(x){L.push("- "+x.c.name+": "+x.score+"/100")});
+  L.push("","Actions in priority order:");
+  g.forEach(function(x,i){L.push((i+1)+". ["+prio(x)[0]+"] "+x.q.title+(s.done[x.q.id]?" (done)":""))});
+  if(!g.length)L.push("No gaps found.");
+  L.push("","Educational guidance based only on the answers given. Not a security audit.");
+  return L.join("\n");
+}
+function copySummary(){
+  var box=$("as-copy"),text=summaryText();
+  function fallback(){
+    box.innerHTML='<p class="fine">Select and copy the text below.</p><textarea class="as-copybox" readonly rows="10" aria-label="Report summary"></textarea>';
+    var ta=box.querySelector("textarea");ta.value=text;ta.focus();ta.select();
+  }
+  try{
+    navigator.clipboard.writeText(text).then(function(){box.innerHTML='<p class="fine">Summary copied.</p>'},fallback);
+  }catch(e){fallback()}
+}
+
+function example(){
+  readForm();
+  s.name="Mariana's Clothing Store";s.type="Online store";s.size="Just me";
+  s.tools={social:true,chat:true,pay:true,cloud:true};
+  intro();
+}
+
+var root=$("view-check");
+root.addEventListener("click",function(e){
+  var t=e.target.closest("button");if(!t)return;
+  var d=t.dataset;
+  if(d.tool){s.tools[d.tool]=!s.tools[d.tool];t.setAttribute("aria-pressed",!!s.tools[d.tool]);var c=$("as-n");if(c)c.textContent=countText();return}
+  if(d.ans!==undefined){answer(+d.ans);return}
+  switch(d.a){
+    case "start":start();break;
+    case "example":example();break;
+    case "back":if(s.i>0){s.i--;question()}else{intro()}break;
+    case "next":if(s.ans[s.list[s.i].id]!==undefined)advance();break;
+    case "review":s.i=0;question();break;
+    case "again":s.prev=s.last;s.ans={};s.done={};s.i=0;s.list=build();question();break;
+    case "print":try{window.print()}catch(x){}break;
+    case "copy":copySummary();break;
+  }
 });
+root.addEventListener("change",function(e){
+  var t=e.target;
+  if(t.dataset&&t.dataset.done){
+    s.done[t.dataset.done]=t.checked;
+    var a=t.closest(".as-item");if(a)a.classList.toggle("done",t.checked);
+    updateProgress();
+    return;
+  }
+  if(t.id==="as-type"||t.id==="as-size"){readForm();var c=$("as-n");if(c)c.textContent=countText()}
+});
+document.addEventListener("keydown",function(e){
+  if(s.stage!=="q"||root.classList.contains("hidden"))return;
+  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  var tag=e.target&&e.target.tagName;if(tag==="INPUT"||tag==="SELECT"||tag==="TEXTAREA")return;
+  var k=parseInt(e.key,10);
+  if(k>=1&&k<=4){e.preventDefault();answer(k-1)}
+});
+
+window.checklist=window.assessment=function(){
+  if(s.stage==="report")report();else if(s.stage==="q")question();else intro();
+};
 })();
+
 </script>
 </body>
 </html>
 
-</body></html>
